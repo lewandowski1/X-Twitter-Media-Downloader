@@ -1,0 +1,9 @@
+# Built by site/make-zip.ps1, and the Firefox file Mozilla signs (see README.md)
+site/*.zip
+site/*.xpi
+store/
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store

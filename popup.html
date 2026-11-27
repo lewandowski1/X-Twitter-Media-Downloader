@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>X/Twitter Media Downloader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="hero">
+    <img src="icons/icon128.png" width="52" height="52" alt="">
+    <div>
+      <h1>X/Twitter Media<br>Downloader</h1>
+      <p>Point at a post with a video on X and click <span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11.2M7.4 10.3l4.6 4.6 4.6-4.6M4 15.8v2.7A2 2 0 0 0 6 20.5h12a2 2 0 0 0 2-2v-2.7"/></svg></span> in the corner of its video.</p>
+    </div>
+  </header>
+
+  <section>
+    <h2>This page</h2>
+    <p id="status" role="status"><span id="dot"></span><span id="status-text">Checking…</span></p>
+    <p id="hint" class="hint"></p>
+    <button id="reload" type="button" class="small" hidden>Reload this tab</button>
+    <details id="trouble" hidden>
+      <summary>Something not working?</summary>
+      <p class="hint">Copy how this page is built and send it to the developer. It holds element names and counts, no post text or account.</p>
+      <button id="copy" type="button" class="small">Copy details</button>
+      <span id="copied" class="hint" role="status"></span>
+    </details>
+  </section>
+
+  <section>
+    <h2>Button</h2>
+    <div class="row">
+      <span id="corner-label">Corner of the video</span>
+      <div class="corners" role="radiogroup" aria-labelledby="corner-label">
+        <input type="radio" name="corner" value="top-left" aria-label="Top left" title="Top left">
+        <input type="radio" name="corner" value="top-right" aria-label="Top right" title="Top right">
+        <input type="radio" name="corner" value="bottom-left" aria-label="Bottom left" title="Bottom left">
+        <input type="radio" name="corner" value="bottom-right" aria-label="Bottom right" title="Bottom right">
+      </div>
+    </div>
+    <div class="row">
+      <span id="show-label">Show it</span>
+      <div class="seg" role="radiogroup" aria-labelledby="show-label">
+        <label><input type="radio" name="show" value="hover"><span>On hover</span></label>
+        <label><input type="radio" name="show" value="always"><span>Always</span></label>
+      </div>
+    </div>
+    <p class="hint" id="show-hint"></p>
+  </section>
+
+  <section>
+    <h2>Formats</h2>
+    <dl>
+      <div><dt>MP4</dt><dd>Original, high, medium or low, with sizes</dd></div>
+      <div><dt>MP3</dt><dd>The sound, up to 20 minutes</dd></div>
+      <div><dt>GIF</dt><dd>Up to 30 seconds</dd></div>
+    </dl>
+    <p class="hint">Only save videos you own or have permission to use.</p>
+  </section>
+
+  <section class="links">
+    <a id="donate" class="btn primary" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+      Support the creator
+    </a>
+    <a id="website" class="btn" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg>
+      Visit creator website
+    </a>
+  </section>
+
+  <footer>Version <span id="version"></span></footer>
+
+  <script src="settings.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

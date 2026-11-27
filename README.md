@@ -23,7 +23,7 @@ Point at a video in a post: a save icon appears in its top-left corner (or the c
 
 A ring around the icon shows the progress; click it to cancel. The file goes to the Downloads folder as `user-postid.mp4` and so on. A post with several videos lists them all, and so does one that quotes a post with videos.
 
-Click the toolbar icon to see whether it is running on the tab and found videos there. **Support the creator** opens the Ko-fi page and **Visit creator website** opens nikma.xyz (both are in `LINKS` in `popup.js`). Under **Something not working?**, **Copy details** copies how the page is built, as element names and counts only, for reporting a problem.
+Click the toolbar icon to see whether it is running on the tab and found videos there. **Support the creator** opens the donate page on nikma.xyz (Ko-fi and crypto), **Visit creator website** opens nikma.xyz and **Contact the creator on X** opens @xnikma on X (all three are in `LINKS` in `popup.js`). Under **Something not working?**, **Copy details** copies how the page is built, as element names and counts only, for reporting a problem.
 
 Only save videos you own or have permission to use.
 

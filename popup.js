@@ -1,12 +1,13 @@
-// The toolbar panel: whether the extension is working on the tab in front, and the support and website
-// links. "Copy details" copies how the page is built (element names and counts only, see layout() in
+// The toolbar panel: whether the extension is working on the tab in front, and the support, website and
+// X links. "Copy details" copies how the page is built (element names and counts only, see layout() in
 // content.js) for reporting a problem.
 const ext = globalThis.browser ?? globalThis.chrome;
 const $ = (id) => document.getElementById(id);
 
 const LINKS = {
-  donate: 'https://ko-fi.com/nikma',
+  donate: 'https://nikma.xyz/donate/',
   website: 'https://nikma.xyz',
+  contact: 'https://x.com/xnikma',
 };
 for (const [id, url] of Object.entries(LINKS)) $(id).href = url;
 
